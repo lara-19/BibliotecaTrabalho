@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 <?php
 
 
@@ -6,7 +5,7 @@
 require_once "form_funcionario.php";
 
 if (!isset($_GET['id'])) {
-    //formulário em branco
+   
     $id = 0;
     $nome = "";
     $cpf = "";
@@ -31,8 +30,7 @@ if (!isset($_GET['id'])) {
 }
 
 ?>
-=======
->>>>>>> Stashed changes
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

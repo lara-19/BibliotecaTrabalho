@@ -1,7 +1,13 @@
 <?php
+session_start();
 require_once "conexao.php";
 
-$id = $_GET['id'];
+if (!isset($_SESSION['idfuncionario'])) {
+    header("Location: index.php");
+    exit;
+}
+
+$id = $_SESSION['idfuncionario'];
 
 $sql = "SELECT * FROM funcionario WHERE idfuncionario = ?";
 
@@ -27,10 +33,8 @@ $l = mysqli_fetch_array($resultado);
 
 <h1>Editar Funcionario</h1>
 
-<form action="resultado_funcionario.php" method="post" enctype="multipart/form-data"> </form>
+<form action="resultado_funcionario.php" method="post" enctype="multipart/form-data"> 
 
-    <input type="text" name="idfuncionario"
-    value="<?php echo $l['idfuncionario']; ?>">
 
     Nome:<br>
     <input type="text" name="nome"
@@ -53,12 +57,15 @@ $l = mysqli_fetch_array($resultado);
     <br><br>
 
  
-    Foto atual: <?php echo $l['foto']; ?>
+    Nova foto:<br>
+    <input type="file" name="foto">
     <br><br>
 
     <input type="submit" value="Salvar alterações">
 
 </form>
+    <br>
+    <a href="tela_principal.php">Voltar</a>
 
 </body>
 </html>

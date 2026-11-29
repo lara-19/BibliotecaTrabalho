@@ -28,5 +28,5 @@ mysqli_stmt_bind_param($comando, "sssss", $nome, $email, $cpf, $nova_senha, $nov
 
 mysqli_stmt_execute($comando);
 
-header("Location: index.php");
+header("Location: listar_leitor.php");
 ?>

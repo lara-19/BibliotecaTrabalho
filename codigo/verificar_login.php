@@ -1,6 +1,6 @@
 <?php
 
-
+session_start();
 require_once "conexao.php";
 
 $email = $_POST['email'];
@@ -25,7 +25,6 @@ if ($quantidade == 1) {
         $id = $linha['idfuncionario'];
         // $foto = $linha['foto'];
 
-        session_start();
         $_SESSION['email'] = $email;
         $_SESSION['nome'] = $nome;
         $_SESSION['idfuncionario'] = $id;

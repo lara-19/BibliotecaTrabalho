@@ -1,12 +1,36 @@
-
 <?php
+session_start();
 require_once "conexao.php";
 
-$id = $_POST['idfuncionario'];
+if (!isset($_SESSION['idfuncionario'])) {
+    header("Location: index.php");
+    exit;
+}
+
+$id = $_SESSION['idfuncionario'];
+
 $nome = $_POST['nome'];
 $cpf = $_POST['cpf'];
 $email = $_POST['email'];
 $senha = $_POST['senha'];
+
+$sql2 = "SELECT * FROM funcionario WHERE idfuncionario = ?";
+
+$comando2 = mysqli_prepare($conexao, $sql2);
+
+mysqli_stmt_bind_param($comando2, "i", $id);
+
+mysqli_stmt_execute($comando2);
+
+$resultado = mysqli_stmt_get_result($comando2);
+
+$l = mysqli_fetch_array($resultado);
+
+if ($senha != "") {
+    $senha = password_hash($senha, PASSWORD_DEFAULT);
+} else {
+    $senha = $l['senha'];
+}
 
 if ($_FILES['foto']['name'] != "") {
 
@@ -25,22 +49,10 @@ if ($_FILES['foto']['name'] != "") {
     $foto = $novo_nome;
 
 } else {
-
-    $sql2 = "SELECT foto FROM funcionario WHERE idfuncionario = ?";
-
-    $comando2 = mysqli_prepare($conexao, $sql2);
-
-    mysqli_stmt_bind_param($comando2, "i", $id);
-
-    mysqli_stmt_execute($comando2);
-
-    $resultado = mysqli_stmt_get_result($comando2);
-
-    $l = mysqli_fetch_array($resultado);
-
-    $foto = $l['foto'];
+      $foto = $l['foto'];
 
 }
+
 
 $sql = "UPDATE funcionario SET nome = ?, cpf = ?, email = ?, senha = ?, foto = ? WHERE idfuncionario = ?";
 
@@ -50,7 +62,11 @@ mysqli_stmt_bind_param($comando, "sssssi", $nome, $cpf, $email, $senha, $foto, $
 
 mysqli_stmt_execute($comando);
 
-header("location: listar_funcionario.php");
+$_SESSION['nome'] = $nome;
+$_SESSION['email'] = $email;
+
+
+header("location: tela_principal.php");
 
 exit;
 ?>

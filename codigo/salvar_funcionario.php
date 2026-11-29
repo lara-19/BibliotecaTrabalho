@@ -1,4 +1,5 @@
 <?php
+session_start();
  require_once "conexao.php";
 
  $nome = $_POST['nome'];
@@ -28,6 +29,23 @@ mysqli_stmt_bind_param($comando, "sssss", $nome, $cpf, $email, $nova_senha, $nov
 
 mysqli_stmt_execute($comando);
 
-header("location:listar_funcionario.php");
+$sql2 = "SELECT * FROM funcionario WHERE email = ?";
+
+$comando2 = mysqli_prepare($conexao, $sql2);
+
+mysqli_stmt_bind_param($comando2, "s", $email);
+
+mysqli_stmt_execute($comando2);
+
+$resultado = mysqli_stmt_get_result($comando2);
+
+$l = mysqli_fetch_array($resultado);
+
+$_SESSION['idfuncionario'] = $l['idfuncionario'];
+$_SESSION['nome'] = $l['nome'];
+$_SESSION['email'] = $l['email'];
+
+
+header("location:tela_principal.php");
 
 ?>

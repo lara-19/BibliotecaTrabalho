@@ -27,7 +27,7 @@ $funcionarios = mysqli_stmt_get_result($funcionario);
         <th>email</th>
         <th>senha</th>
         <th>Foto</th>
-        <th>Ação</th>
+      
     </tr>
 
     <?php
@@ -41,8 +41,7 @@ $funcionarios = mysqli_stmt_get_result($funcionario);
         echo "<td>{$l['email']} </td>";
         echo "<td>{$l['senha']} </td>";
         echo "<td>{$l['foto']} </td>";
-        echo "<td><a href='editar_funcionario.php?id={$l['idfuncionario']}'>Editar</a></td>";
-    echo "</tr>";
+        
 
     
     }
