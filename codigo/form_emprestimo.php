@@ -3,8 +3,10 @@ require_once "conexao.php";
 
 $sql = "SELECT * FROM livro";
 $resultado = mysqli_query($conexao, $sql);
-?>
 
+$sql2 = "SELECT * FROM leitor";
+$resultado2 = mysqli_query($conexao, $sql2);
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -23,8 +25,30 @@ Data de Entrega:<br>
 <input type="date" name="data_entrega"><br><br>
 
 <br>
+
 Data de Delução:<br>
 <input type="date" name="data_recebimento">
+
+<br><br>
+
+Selecione um leitor:<br>
+
+<select name="idleitor" >
+    <option value="">Selecione</option>
+
+    <?php
+    while ($leitor = mysqli_fetch_array($resultado2)) {
+    ?>
+
+        <option value="<?php echo $leitor['idleitor']; ?>">
+            <?php echo $leitor['nome']; ?>
+        </option>
+
+    <?php
+    }
+    ?>
+</select>
+
 <br><br>
 
 Selecione um livro:<br>
@@ -45,7 +69,7 @@ Selecione um livro:<br>
     }
     ?>
 
-<input type="submit" name="Salvar"
+<input type="submit" name="Salvar">
     
 </body>
 </html>

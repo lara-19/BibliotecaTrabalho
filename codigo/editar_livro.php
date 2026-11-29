@@ -29,7 +29,7 @@ $l = mysqli_fetch_array($resultado);
 
 <form action="resultado_livro.php" method="post">
 
-    value="<?php echo $l['idlivro']; ?>">
+    
 
     Título:<br>
     <input type="text" name="titulo"
