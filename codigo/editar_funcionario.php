@@ -52,9 +52,8 @@ $l = mysqli_fetch_array($resultado);
     <br><br>
 
     Senha:<br>
-    <input type="text" name="senha"
-    value="<?php echo $l['senha']; ?>">
-    <br><br>
+<input type="password" name="senha">
+<br><br>
 
  
     Nova foto:<br>

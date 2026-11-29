@@ -1,6 +1,4 @@
 <?php
-
-session_start();
 require_once "conexao.php";
 
 $email = $_POST['email'];
@@ -15,24 +13,31 @@ mysqli_stmt_execute($comando);
 $resultado = mysqli_stmt_get_result($comando);
 $quantidade = mysqli_num_rows($resultado);
 
+
+
 if ($quantidade == 1) {
     $linha = mysqli_fetch_array($resultado);
     $senha_banco = $linha['senha'];
+    
 
     if (password_verify($senha, $senha_banco)) {
         $nome = $linha['nome'];
         $email = $linha['email'];
-        $id = $linha['idfuncionario'];
+        $idfuncionario = $linha['idfuncionario'];
         // $foto = $linha['foto'];
 
+        session_start();
         $_SESSION['email'] = $email;
         $_SESSION['nome'] = $nome;
-        $_SESSION['idfuncionario'] = $id;
+        $_SESSION['idfuncionario'] = $idfuncionario;
 
         header("Location: tela_principal.php");
+        exit;
     } else {
         header("Location: index.php?erro=login&email=$email");
-    }
+        exit;
+        }
 } else {
     header("Location: index.php?erro=login&email=$email");
-}
+    exit;
+    }

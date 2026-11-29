@@ -66,7 +66,7 @@ $_SESSION['nome'] = $nome;
 $_SESSION['email'] = $email;
 
 
-header("location: tela_principal.php");
+header("location: depoisdeform.php");
 
 exit;
 ?>

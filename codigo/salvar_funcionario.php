@@ -46,6 +46,6 @@ $_SESSION['nome'] = $l['nome'];
 $_SESSION['email'] = $l['email'];
 
 
-header("location:tela_principal.php");
+header("location:depoisdeform.php");
 
 ?>
