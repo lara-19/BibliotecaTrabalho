@@ -1,16 +1,10 @@
 body{
 
     background-color: #e2c695;
-
     margin: top 100px;
- 
     text-align: center;
-
-   
-    font-family: 'Times New Roman', Times, serif;
-    
+    font-family: 'Times New Roman', Times, serif;  
     color:  #554016;
-
     font-size: 20px;
 
 }
@@ -18,7 +12,6 @@ body{
 
 input{
     width: 300px;
-
     height: 30px;
 }
 
@@ -26,9 +19,16 @@ input{
 
 a{
      color:  #554016;
-
       font-size: 20px;
 
 
 }
 
+h1{
+    color: rgb(58, 43, 20);
+    
+}
+
+input{
+    border-radius: 12px;
+}

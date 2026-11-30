@@ -9,7 +9,7 @@
  
 <body>
     
-<h2>Seja Bem Vindo! Digite seu email e senha pára acessar!</h2>
+<h2>Seja Bem Vindo! Digite seu email e senha para acessar!</h2>
 
     <form action="verificar_login.php" method="post">
         E-mail: <br>
