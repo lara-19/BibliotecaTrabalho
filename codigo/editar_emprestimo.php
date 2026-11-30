@@ -1,3 +1,4 @@
+ <link rel="stylesheet" href="style.css">
 Selecione os livros:<br>
 
 <?php

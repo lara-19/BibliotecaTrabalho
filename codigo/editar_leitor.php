@@ -1,3 +1,4 @@
+ <link rel="stylesheet" href="style.css">
 <?php
 session_start();
 require_once "conexao.php";

@@ -1,0 +1,21 @@
+body{
+
+    background-color: #f5dcac;
+
+    background-image: url('livros.jpeg');
+
+    text-align: center;
+
+    font-family: italic;
+    
+    color:  #554016;
+
+    font-size: 20px;
+
+
+}
+
+a{
+    color: #554016;
+};
+

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tela Principal</title>
 </head>
+ <link rel="stylesheet" href="style.css">
 <body>
 <h1>Editar meu cadastro</h1>
 
