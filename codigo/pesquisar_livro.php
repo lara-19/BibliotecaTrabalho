@@ -1,3 +1,4 @@
+ <link rel="stylesheet" href="style.css">
 <?php
 if (isset($_GET['valor'])) {
     $valor = $_GET['valor'];

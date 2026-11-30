@@ -8,7 +8,8 @@
 </head>
  
 <body>
-
+    
+<h2>Seja Bem Vindo! Digite seu email e senha pára acessar!</h2>
 
     <form action="verificar_login.php" method="post">
         E-mail: <br>
@@ -21,6 +22,8 @@
 
     <a href="principal.php">Não tenho cadastro.</a>
 
-    
+     
+    <br>
+
 </body>
 </html>
