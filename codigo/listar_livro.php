@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 require_once "conexao.php";
 
@@ -14,6 +13,8 @@ $livros = mysqli_stmt_get_result($livro);
 <html>
 <head>
     <title>Listar Livros</title>
+     <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 

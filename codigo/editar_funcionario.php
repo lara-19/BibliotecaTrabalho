@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 session_start();
 require_once "conexao.php";
@@ -29,6 +28,7 @@ $l = mysqli_fetch_array($resultado);
 <head>
     <meta charset="UTF-8">
     <title>Editar Funcionario</title>
+     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -65,7 +65,7 @@ $l = mysqli_fetch_array($resultado);
 
 </form>
     <br>
-    <a href="tela_principal.php">Voltar</a>
+    <a href="index.php">Voltar</a>
 
 </body>
 </html>

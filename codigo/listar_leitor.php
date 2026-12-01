@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 require_once "conexao.php";
 
@@ -13,6 +12,8 @@ $leitores = mysqli_stmt_get_result($leitor);
 <!DOCTYPE html>
 <html>
 <head>
+     <link rel="stylesheet" href="style.css">
+
     <title>Listar Funcionario</title>
 </head>
 <body>

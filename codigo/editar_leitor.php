@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 session_start();
 require_once "conexao.php";
@@ -24,6 +23,7 @@ $l = mysqli_fetch_array($resultado);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leitor</title>
+     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form action="resultado_leitor.php" method="post" enctype="multipart/form-data">

@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 require_once "conexao.php";
 
@@ -15,6 +14,7 @@ $resultado2 = mysqli_query($conexao, $sql2);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 

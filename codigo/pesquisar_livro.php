@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 if (isset($_GET['valor'])) {
     $valor = $_GET['valor'];
@@ -21,6 +20,8 @@ if (isset($_GET['valor'])) {
             width: 240px;
         }
     </style>
+     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>

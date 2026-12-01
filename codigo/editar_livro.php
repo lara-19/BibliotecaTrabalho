@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 require_once "conexao.php";
 
@@ -23,6 +22,7 @@ $l = mysqli_fetch_array($resultado);
 <head>
     <meta charset="UTF-8">
     <title>Editar Livro</title>
+     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 

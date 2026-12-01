@@ -1,4 +1,3 @@
- <link rel="stylesheet" href="style.css">
 <?php
 require_once "conexao.php";
 
@@ -14,6 +13,8 @@ $emprestimos = mysqli_stmt_get_result($emprestimo);
 <html>
 <head>
     <title>Listar Emprestimo</title>
+     <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
